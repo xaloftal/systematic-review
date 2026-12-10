@@ -1,0 +1,13 @@
+ipykernel
+requests
+pandas
+matplotlib
+rapidfuzz
+python-dotenv
+biopython
+beautifulsoup4
+lxml
+rispy
+bibtexparser
+typer
+rich

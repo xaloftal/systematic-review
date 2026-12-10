@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.py[cod]
+.env
+src/config/config.json
+config.json
+.ipynb_checkpoints/
+output/*
+!output/.gitkeep

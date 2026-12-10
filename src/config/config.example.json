@@ -1,0 +1,131 @@
+{
+  "search_query": "(\"machine learning\" OR \"deep learning\") AND (\"electronic health record\" OR FHIR)",
+  "additional_queries": [],
+  "sources": {
+    "enabled": [
+      "pubmed",
+      "ieee_xplore",
+      "sciencedirect",
+      "biorxiv",
+      "mdpi",
+      "researchgate",
+      "jmir",
+      "frontiers",
+      "bmj"
+    ],
+    "max_results_per_source": 500,
+    "prefer_native_api": true,
+    "allow_keyless_fallback": true,
+    "researchgate_import_files": []
+  },
+  "deduplication": {
+    "by_doi": true,
+    "by_title_and_authors": true,
+    "by_title_only": false,
+    "fuzzy_title_threshold": 92,
+    "fuzzy_authors_threshold": 75
+  },
+  "screening_criteria": {
+    "year_min": 2018,
+    "year_max": 2026,
+    "allowed_languages": [
+      "en"
+    ],
+    "open_access_only": false
+  },
+  "eligibility_criteria": {
+    "exclude_retracted": true,
+    "allow_preprints": true,
+    "exclude_literature_reviews": false,
+    "exclude_editorials_and_opinions": true,
+    "exclude_news_and_blogs": true,
+    "exclude_corrections_and_errata": true,
+    "ineligible_publication_types": [
+      "editorial",
+      "opinion",
+      "comment",
+      "commentary",
+      "letter",
+      "news",
+      "newspaper article",
+      "blog",
+      "blog-post",
+      "erratum",
+      "published erratum",
+      "corrigendum",
+      "correction",
+      "paratext",
+      "book",
+      "book-chapter",
+      "book-section",
+      "dataset",
+      "grant"
+    ],
+    "bibliographic_requirements": {
+      "require_authors": true,
+      "require_publication_date": true,
+      "require_doi_or_link": true
+    },
+    "require_abstract": true,
+    "min_abstract_words": 20,
+    "require_doi": false,
+    "keyword_match_fields": [
+      "title",
+      "abstract"
+    ],
+    "topic_relevance": {
+      "whole_word_match": true,
+      "match_fields": [
+        "title",
+        "abstract"
+      ],
+      "required_concept_groups": [],
+      "any_of_combinations": [
+        {
+          "name": "Example Combination: AI / ML in Health Records",
+          "groups": [
+            {
+              "name": "AI / Machine Learning Focus",
+              "require_title_or_min_count": 2,
+              "any_of": [
+                "machine learning",
+                "deep learning",
+                "neural network"
+              ],
+              "case_sensitive_any_of": [
+                "AI",
+                "LLM"
+              ]
+            },
+            {
+              "name": "Health Data / Interoperability",
+              "any_of": [
+                "fhir",
+                "hl7",
+                "openehr",
+                "electronic health record",
+                "interoperability"
+              ],
+              "case_sensitive_any_of": [
+                "EHR",
+                "EMR"
+              ]
+            }
+          ]
+        }
+      ],
+      "irrelevant_keywords": []
+    },
+    "ineligible_study_designs": {
+      "excluded_keywords": []
+    },
+    "exclusion_keywords": []
+  },
+  "output": {
+    "directory": "output",
+    "all_papers_csv": "all_papers_results.csv",
+    "included_csv": "included_studies.csv",
+    "prisma_diagram": "prisma_flow_diagram.png",
+    "summary_json": "prisma_summary.json"
+  }
+}
